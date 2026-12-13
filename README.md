@@ -1,3 +1,12 @@
+> [!IMPORTANT]
+> **CarTUI has moved to [AtlasTerm](https://github.com/Cycl0o0/AtlasTerm)!**
+>
+> CarTUI is no longer actively developed as a standalone project. Its development has been continued under **AtlasTerm**, the successor project, with a broader scope, improved architecture, and expanded mapping and navigation capabilities.
+>
+> **New repository:** https://github.com/Cycl0o0/AtlasTerm
+>
+> Please follow AtlasTerm for all future updates, releases, and contributions.
+
 # CarTUI
 
 ```
